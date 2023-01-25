@@ -1,0 +1,1 @@
+Mxrecord täytyy olla julkisessa verkossa jotta sähköposti kulkee sisäverkon ulkopuolellakin.
